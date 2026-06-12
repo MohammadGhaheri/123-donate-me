@@ -1,17 +1,16 @@
 <?php
 /**
- * Bijack Donate - Production configuration
+ * 123 Donate Me - Sample configuration file
  *
- * نصب پیشنهادی:
- * public_html/donate/
- *
- * پس از آپلود، فقط مقادیر DATABASE و ZARINPAL را تنظیم کنید.
+ * برای نصب:
+ * 1. از این فایل یک کپی با نام config.php بسازید.
+ * 2. مقادیر دیتابیس، base_url و merchant_id را تنظیم کنید.
  */
 return [
     'app' => [
-        'name' => 'حمایت از پروژه‌های متن‌باز محمد قاهری',
-        'tagline' => 'اگر ابزارها و ماژول‌های من در GitHub برای شما مفید بوده، می‌توانید با یک حمایت کوچک به ادامه توسعه، رفع باگ و مستندسازی آن‌ها کمک کنید.',
-        'base_url' => 'https://bijack.ir/donate',
+        'name' => 'حمایت از پروژه‌های متن‌باز',
+        'tagline' => 'اگر این پروژه‌ها برای شما مفید بوده، می‌توانید با یک حمایت کوچک به ادامه توسعه آن‌ها کمک کنید.',
+        'base_url' => 'https://example.com/donate', // بدون اسلش انتهایی
         'timezone' => 'Asia/Tehran',
         'admin_token' => 'CHANGE_THIS_LONG_RANDOM_TOKEN',
         'debug' => false,
@@ -20,18 +19,18 @@ return [
     'database' => [
         'host' => 'localhost',
         'port' => 3306,
-        'name' => 'BIJACK_DATABASE_NAME',
-        'user' => 'BIJACK_DATABASE_USER',
-        'pass' => 'BIJACK_DATABASE_PASSWORD',
+        'name' => 'DATABASE_NAME',
+        'user' => 'DATABASE_USER',
+        'pass' => 'DATABASE_PASSWORD',
         'charset' => 'utf8mb4',
         'prefix' => 'donate_',
     ],
 
     'zarinpal' => [
-        'merchant_id' => 'BIJACK_ZARINPAL_MERCHANT_ID',
+        'merchant_id' => 'YOUR_ZARINPAL_MERCHANT_ID',
         'currency' => 'IRT', // IRT = تومان، IRR = ریال
         'sandbox' => false,
-        'description_prefix' => 'Donation for Mohammad Ghaheri open-source modules',
+        'description_prefix' => 'Donation for open-source modules',
         'referrer_id' => '',
     ],
 
@@ -51,16 +50,16 @@ return [
     ],
 
     'profile' => [
-        'name' => 'Mohammad Ghaheri',
-        'handle' => 'MohammadGhaheri',
-        'avatar_text' => 'MG',
+        'name' => 'Your Name',
+        'handle' => 'YourHandle',
+        'avatar_text' => 'YN',
         'avatar_image' => '', // مثال: public/assets/avatar.jpg یا https://example.com/avatar.jpg
-        'github' => 'https://github.com/MohammadGhaheri',
-        'linkedin' => 'https://ir.linkedin.com/in/mohammadghaheri',
-        'youtube_fa' => 'https://www.youtube.com/@MohammadGhaheri',
-        'youtube_en' => 'https://www.youtube.com/@MohammadGhaheriData',
-        'website' => 'https://bijack.ir',
+        'github' => 'https://github.com/your-username',
+        'linkedin' => 'https://www.linkedin.com/in/your-profile',
+        'youtube_fa' => 'https://www.youtube.com/@YourPersianChannel',
+        'youtube_en' => 'https://www.youtube.com/@YourEnglishChannel',
+        'website' => 'https://example.com',
         'project_github' => 'https://github.com/MohammadGhaheri/123-donate-me',
-        'email' => 'mohammad.ghaheri@gmail.com',
+        'email' => 'you@example.com',
     ],
 ];
