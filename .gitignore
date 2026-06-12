@@ -1,0 +1,15 @@
+# Local production config
+/config/config.php
+
+# Logs
+/storage/logs/*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
